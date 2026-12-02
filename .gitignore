@@ -78,3 +78,6 @@ archive/
 engine/target/
 engine/staging/
 engine/python/.venv/
+
+# Claude Code agent worktrees (created by: git worktree add ... .claude/worktrees/<slug>)
+.claude/worktrees/
