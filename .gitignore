@@ -78,3 +78,6 @@ archive/
 engine/target/
 engine/staging/
 engine/python/.venv/
+
+# Git worktrees (agent scratch space — CLAUDE.md "Git workflow")
+.claude/worktrees/
