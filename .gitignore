@@ -78,3 +78,6 @@ archive/
 engine/target/
 engine/staging/
 engine/python/.venv/
+
+# Claude Code agent worktrees (session-local scratch, not project files)
+.claude/worktrees/
